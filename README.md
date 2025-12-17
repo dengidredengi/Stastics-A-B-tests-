@@ -1,1 +1,1 @@
-# Stastics-A-B-tests-
+# Stastics (A/B-tests)
